@@ -1,4 +1,4 @@
-# Hello, I'm Bogdan (Bogdanity10k)
+# Hello, I'm Bogdan (strabbz)
 
 ## About me:
 - Passionate about factory and automation games
@@ -7,16 +7,11 @@
 
 ## Skills:
 - Unity (Beginner)
-- C# (Year 2)
+- Unreal Engine (Beginner)
+- C++ (Arduino IDE)
+- C# (Year 3)
+- HTML, CSS, JS & PHP
 
-## Goals:
-- Master Unity & C#
-- Learn 3D modelling & animation
-- Publish my first game
-
-## How to reach me:
+## Contact:
 - [![Email](https://img.shields.io/badge/Email-white?logo=gmail)](mailto:b.stanisavljevic.dev@gmail.com)  
 - [![YouTube](https://img.shields.io/badge/YouTube-darkred?logo=youtube)](https://www.youtube.com/@Bogdanity10kGameDev)
-
-## ⚡ Fun fact:
-- I started my Game Dev journey because I wanted to make a *Cats Are Liquid* fangame!
